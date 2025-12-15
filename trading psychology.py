@@ -5,7 +5,7 @@ from dateutil.relativedelta import relativedelta
 import re
 
 # YouTube API Key - USE ENVIRONMENT VARIABLES IN PRODUCTION!
-API_KEY = st.secrets.get("AIzaSyBd08L8CArD0ZVb1T7CtLn_1a7nYORsW8s")
+API_KEY = "AIzaSyBd08L8CArD0ZVb1T7CtLn_1a7nYORsW8s"
 YOUTUBE_SEARCH_URL = "https://www.googleapis.com/youtube/v3/search"
 YOUTUBE_VIDEO_URL = "https://www.googleapis.com/youtube/v3/videos"
 YOUTUBE_CHANNEL_URL = "https://www.googleapis.com/youtube/v3/channels"
